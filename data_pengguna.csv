@@ -1,0 +1,7 @@
+id_pengguna,nama_pengguna,kata_sandi,peran
+1,el,123456,penjual
+2,ell,123456,penjual
+3,pembeli1,123456,pembeli
+4,w,123456,penjual
+5,e,123456,pembeli
+6,d,123456,penjual

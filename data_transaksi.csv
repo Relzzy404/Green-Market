@@ -1,0 +1,4 @@
+id_transaksi,id_pembeli,id_produk,nama_produk,jumlah,harga_satuan,total_harga,metode_pembayaran,status_pembayaran,metode_pengiriman,status_pengiriman,tanggal_transaksi
+2ba16c4f-e77e-476b-9e3d-f13cdf27a057,1,6,Teh,5,4444.0,22220.0,Transfer Mandiri,Lunas,JNE,Diterima,2024-12-09 22:58:54
+3357e886-91ae-4846-862f-4a9b7fa81eb8,6,3,Jagung,5,5000.0,25000.0,Transfer Mandiri,Lunas,JNE,Diterima,2024-12-11 10:31:52
+b6926b1a-36ee-4a00-912a-0613b7cb6b33,3,1,tomat,5,5000.0,25000.0,Transfer Mandiri,Menunggu Pembayaran,JNE,Sedang Diproses,2024-12-11 10:38:39
